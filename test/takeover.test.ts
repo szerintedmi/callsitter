@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, test } from "bun:test";
-import { upgradeWebSocket, websocket } from "hono/bun";
+import { upgradeWebSocket, websocket } from "@hono/bun";
 import type { OwnerAudioLeg, OwnerPageStats, TakeoverHandle } from "../src/core/ports";
 import { buildClient } from "../src/runtime/client-assets";
 import { takeoverRoutes, type TakeoverManager } from "../src/web/takeover";

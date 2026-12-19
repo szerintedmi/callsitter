@@ -1,7 +1,7 @@
 # syntax=docker/dockerfile:1
 # Production image (deploy/compose.yaml, docs/deploy.md). CI uses this base image's Bun version;
 # the digest pins the exact image.
-FROM oven/bun:1.4.4-slim@sha256:1846adf22496bd711036aae8be147e57bdebbaea2e5264e3e0b5af1db187d9a4 AS base
+FROM oven/bun:1.5.0-slim@sha256:87bb0c95059d336a4f0eeb75385e4035a6027e7323ac0d91587c2fa83e44123d AS base
 WORKDIR /app
 
 FROM base AS deps
