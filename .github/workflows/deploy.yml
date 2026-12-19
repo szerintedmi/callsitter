@@ -74,8 +74,8 @@ jobs:
     permissions:
       packages: read # the job's GITHUB_TOKEN lets the VPS pull the image once
     env:
-      CLOUDFLARED_VERSION: 2026.10.4
-      CLOUDFLARED_SHA256: ae5e8add7884b0531d66bbca4570d1de491ff6da51e4ebe7eb160cdf241d9e42
+      CLOUDFLARED_VERSION: 2026.12.2
+      CLOUDFLARED_SHA256: 758796d8fdea3c095a6899865e50a7a80b99d12d63a6e0e881ac14dcb1da51c2
       SSH_HOST: ${{ vars.DEPLOY_SSH_HOST }}
       SSH_USER: ${{ vars.DEPLOY_SSH_USER || 'deploy' }}
       IMAGE_REF: ${{ needs.image.outputs.ref }}

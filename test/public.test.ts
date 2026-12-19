@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, setSystemTime, spyOn, test } from "bun:test";
-import { upgradeWebSocket, websocket } from "hono/bun";
+import { upgradeWebSocket, websocket } from "@hono/bun";
 import type { ServerWebSocket } from "bun";
 import { mkdtempSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";

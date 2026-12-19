@@ -1,4 +1,4 @@
-import { upgradeWebSocket, websocket } from "hono/bun";
+import { upgradeWebSocket, websocket } from "@hono/bun";
 import { join } from "node:path";
 import { watchConfig, YamlDirSource } from "../adapters/config/yaml-fs";
 import { JevClassifier } from "../adapters/jev/classifier";

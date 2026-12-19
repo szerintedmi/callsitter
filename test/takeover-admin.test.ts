@@ -1,5 +1,5 @@
 import { afterAll, beforeAll, beforeEach, describe, expect, test } from "bun:test";
-import { upgradeWebSocket, websocket } from "hono/bun";
+import { upgradeWebSocket, websocket } from "@hono/bun";
 import { sign } from "hono/jwt";
 import { openSqlite, SqliteRepo } from "../src/adapters/storage/sqlite";
 import { TelnyxVerifier } from "../src/adapters/telnyx/signature";

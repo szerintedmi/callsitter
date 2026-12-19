@@ -158,7 +158,7 @@ const Ended: FC<{ r: CallRecord }> = ({ r }) => (
 const VERDICTS: readonly VerdictName[] = ["scam", "spam", "genuine", "unclear"];
 
 /** The call list's filters from its query string; unknown values are ignored. */
-function parseFilter(q: Record<string, string>): CallFilter {
+function parseFilter(q: Record<string, string | undefined>): CallFilter {
   const pick = <T extends string>(v: string | undefined, all: readonly T[]) => all.find((x) => x === v);
   return { channel: pick(q.channel, CHANNELS), verdict: pick(q.verdict, VERDICTS) };
 }
